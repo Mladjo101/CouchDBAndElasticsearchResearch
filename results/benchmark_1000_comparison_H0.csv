@@ -1,0 +1,7 @@
+timestamp,test_id,test_name,hypothesis,query_type,description,doc_count,iterations,backend_a,backend_b,avg_ms_a,avg_ms_b,avg_diff_ms,avg_diff_pct,min_ms_a,min_ms_b,min_diff_ms,max_ms_a,max_ms_b,max_diff_ms,faster_scenario
+2026-06-14T13:36:43,T10,multi_criteria_search,H0,complex,Brand + kategorija + tekst u nazivu (Samsung),1004,30,couchdb,elasticsearch,85.7,22.35,-63.35,-73.92,50.29,8.43,-41.86,635.28,33.31,-601.97,B
+2026-06-14T13:36:43,T11,top_rated_in_category,H0,complex,Top 20 po ratingu u kategoriji electronics,1004,30,couchdb,elasticsearch,14.31,23.79,9.48,66.25,9.77,9.24,-0.53,32.15,33.0,0.85,A
+2026-06-14T13:36:43,T12,count_by_brand,H0,complex,Broj dokumenata po brendu (agregacija),1004,30,couchdb,elasticsearch,26.15,15.24,-10.91,-41.72,17.36,7.59,-9.77,43.06,35.85,-7.21,B
+2026-06-14T13:36:43,T13,price_histogram,H0,complex,Histogram cijena (bucket interval 50),1004,30,couchdb,elasticsearch,24.32,13.98,-10.34,-42.52,18.04,7.75,-10.29,35.91,31.73,-4.18,B
+2026-06-14T13:36:43,T4,full_text_search,H0,complex,Kompleksna pretraga teksta + filter category=electronics,1004,30,couchdb,elasticsearch,238.35,21.28,-217.07,-91.07,207.43,10.89,-196.54,386.51,35.65,-350.86,B
+2026-06-14T13:36:43,T5,aggregation_by_category,H0,complex,Agregacija: prosjek i max cijene po kategoriji,1004,30,couchdb,elasticsearch,28.15,13.48,-14.67,-52.11,16.21,8.55,-7.66,128.31,31.11,-97.2,B

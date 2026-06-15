@@ -1,0 +1,42 @@
+couchdb
+http://localhost:5984/_utils/#/_all_dbs
+
+elastic
+http://localhost:9200/
+
+docker (iz root foldera projekta)
+docker compose up -d
+docker compose down
+
+python setup
+pip install -r requirements.txt
+cd scripts
+python seed_data.py --count 1000 --clear
+python setup_environment.py
+python sync_to_es.py
+python warmup_views.py
+python benchmark.py --skip-sync
+
+Testovi (isti T1-T15 u oba scenarija):
+  Jednostavni (H1) - CouchDB u A i B:
+    T1  get_by_id          T7  update_document
+    T2  filter_category    T8  compound_filter
+    T3  filter_price       T9  sort_by_price
+  Kompleksni (H0) - CouchDB u A, Elasticsearch u B:
+    T4  full_text_search   T10 multi_criteria_search
+    T5  aggregation        T11 top_rated_in_category
+                         T12 count_by_brand
+                         T13 price_histogram
+  Write (H2) - CouchDB u A, CouchDB+sync u B:
+    T6  bulk_insert        T14 single_insert
+                         T15 update_with_sync
+
+ili sve odjednom:
+python run_experiment.py --count 100000
+# ako podaci vec postoje u CouchDB i ES (bez ponovnog sync-a ~3 min):
+python run_experiment.py --count 100000 --skip-seed --skip-sync
+
+# ako seed postoji ali ES nije sinhronizovan:
+python run_experiment.py --count 100000 --skip-seed
+
+rezultati: results/benchmark_<count>.csv

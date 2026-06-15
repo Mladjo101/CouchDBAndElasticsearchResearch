@@ -1,0 +1,16 @@
+timestamp,test_id,test_name,hypothesis,query_type,description,doc_count,iterations,backend_a,backend_b,avg_ms_a,avg_ms_b,avg_diff_ms,avg_diff_pct,min_ms_a,min_ms_b,min_diff_ms,max_ms_a,max_ms_b,max_diff_ms,faster_scenario
+2026-06-14T13:32:35,T1,get_by_id,H1,simple,Dohvat jednog dokumenta po ID (CRUD),100004,30,couchdb,couchdb,16.04,15.73,-0.31,-1.93,11.02,10.0,-1.02,34.53,31.63,-2.9,B
+2026-06-14T13:32:35,T10,multi_criteria_search,H0,complex,Brand + kategorija + tekst u nazivu (Samsung),100004,30,couchdb,elasticsearch,5386.65,22.76,-5363.89,-99.58,4529.01,9.22,-4519.79,6830.3,33.96,-6796.34,B
+2026-06-14T13:32:35,T11,top_rated_in_category,H0,complex,Top 20 po ratingu u kategoriji electronics,100004,30,couchdb,elasticsearch,20.59,25.02,4.43,21.52,10.0,9.85,-0.15,35.8,73.75,37.95,A
+2026-06-14T13:32:35,T12,count_by_brand,H0,complex,Broj dokumenata po brendu (agregacija),100004,30,couchdb,elasticsearch,53.2,21.7,-31.5,-59.21,43.07,8.04,-35.03,72.27,33.87,-38.4,B
+2026-06-14T13:32:35,T13,price_histogram,H0,complex,Histogram cijena (bucket interval 50),100004,30,couchdb,elasticsearch,60.66,27.39,-33.27,-54.85,49.08,7.79,-41.29,86.89,59.2,-27.69,B
+2026-06-14T13:32:35,T14,single_insert,H2,write,Insert jednog dokumenta,100004,30,couchdb,couchdb+elasticsearch,51.69,59.99,8.3,16.06,27.73,43.58,15.85,98.93,95.12,-3.81,A
+2026-06-14T13:32:35,T15,update_with_sync,H2,write,Azuriranje dokumenta + sinhronizacija u ES,100004,30,couchdb,couchdb+elasticsearch,50.2,86.93,36.73,73.17,39.41,53.1,13.69,85.52,203.6,118.08,A
+2026-06-14T13:32:35,T2,filter_category,H1,simple,Jednostavan filter: category=electronics,100004,30,couchdb,couchdb,289.51,272.39,-17.12,-5.91,252.58,220.76,-31.82,437.95,340.26,-97.69,B
+2026-06-14T13:32:35,T3,filter_price_range,H1,simple,Jednostavan filter: price izmedju 20 i 100,100004,30,couchdb,couchdb,318.96,257.98,-60.98,-19.12,276.31,236.16,-40.15,434.05,285.68,-148.37,B
+2026-06-14T13:32:35,T4,full_text_search,H0,complex,Kompleksna pretraga teksta + filter category=electronics,100004,30,couchdb,elasticsearch,296.71,42.74,-253.97,-85.6,262.26,16.05,-246.21,487.6,575.24,87.64,B
+2026-06-14T13:32:35,T5,aggregation_by_category,H0,complex,Agregacija: prosjek i max cijene po kategoriji,100004,30,couchdb,elasticsearch,96.75,31.45,-65.3,-67.49,80.64,9.94,-70.7,108.69,246.99,138.3,B
+2026-06-14T13:32:35,T6,bulk_insert,H2,write,Bulk insert 100 dokumenata,100004,30,couchdb,couchdb+elasticsearch,35.73,558.43,522.7,1462.92,27.64,375.59,347.95,114.71,1296.95,1182.24,A
+2026-06-14T13:32:35,T7,update_document,H1,simple,Azuriranje jednog dokumenta (CRUD update),100004,30,couchdb,couchdb,47.29,59.95,12.66,26.77,40.7,37.87,-2.83,89.22,82.85,-6.37,A
+2026-06-14T13:32:35,T8,compound_filter,H1,simple,Vise polja: category + in_stock + raspon cijene,100004,30,couchdb,couchdb,296.8,250.44,-46.36,-15.62,250.17,219.37,-30.8,675.77,502.61,-173.16,B
+2026-06-14T13:32:35,T9,sort_by_price,H1,simple,Sortiranje po cijeni (desc) unutar kategorije electronics,100004,30,couchdb,couchdb,51.41,49.99,-1.42,-2.76,14.94,11.64,-3.3,940.68,816.16,-124.52,B

@@ -1,0 +1,7 @@
+timestamp,test_id,test_name,hypothesis,query_type,description,doc_count,iterations,backend_a,backend_b,avg_ms_a,avg_ms_b,avg_diff_ms,avg_diff_pct,min_ms_a,min_ms_b,min_diff_ms,max_ms_a,max_ms_b,max_diff_ms,faster_scenario
+2026-06-14T13:36:43,T1,get_by_id,H1,simple,Dohvat jednog dokumenta po ID (CRUD),1004,30,couchdb,couchdb,15.22,12.96,-2.26,-14.85,8.23,9.28,1.05,32.56,31.58,-0.98,B
+2026-06-14T13:36:43,T2,filter_category,H1,simple,Jednostavan filter: category=electronics,1004,30,couchdb,couchdb,225.94,246.23,20.29,8.98,201.45,209.42,7.97,302.39,289.69,-12.7,A
+2026-06-14T13:36:43,T3,filter_price_range,H1,simple,Jednostavan filter: price izmedju 20 i 100,1004,30,couchdb,couchdb,241.01,304.47,63.46,26.33,215.83,232.04,16.21,284.6,586.29,301.69,A
+2026-06-14T13:36:43,T7,update_document,H1,simple,Azuriranje jednog dokumenta (CRUD update),1004,30,couchdb,couchdb,40.05,59.79,19.74,49.29,28.12,38.11,9.99,57.48,183.85,126.37,A
+2026-06-14T13:36:43,T8,compound_filter,H1,simple,Vise polja: category + in_stock + raspon cijene,1004,30,couchdb,couchdb,113.99,97.95,-16.04,-14.07,79.16,76.36,-2.8,367.83,162.09,-205.74,B
+2026-06-14T13:36:43,T9,sort_by_price,H1,simple,Sortiranje po cijeni (desc) unutar kategorije electronics,1004,30,couchdb,couchdb,26.72,27.64,0.92,3.44,12.05,10.44,-1.61,296.5,45.57,-250.93,A

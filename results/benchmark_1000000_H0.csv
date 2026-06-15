@@ -1,0 +1,13 @@
+timestamp,scenario,test_id,test_name,query_type,hypothesis,description,backend,doc_count,iterations,avg_ms,min_ms,max_ms
+2026-06-14T16:40:47,A_couchdb_only,T4,full_text_search,complex,H0,Kompleksna pretraga teksta + filter category=electronics,couchdb,1000004,30,284.74,260.13,332.21
+2026-06-14T16:40:47,A_couchdb_only,T5,aggregation_by_category,complex,H0,Agregacija: prosjek i max cijene po kategoriji,couchdb,1000004,30,76.64,65.5,103.1
+2026-06-14T16:40:47,A_couchdb_only,T10,multi_criteria_search,complex,H0,Brand + kategorija + tekst u nazivu (Samsung),couchdb,1000004,30,57751.14,47953.45,114943.52
+2026-06-14T16:40:47,A_couchdb_only,T11,top_rated_in_category,complex,H0,Top 20 po ratingu u kategoriji electronics,couchdb,1000004,30,26.97,10.33,34.99
+2026-06-14T16:40:47,A_couchdb_only,T12,count_by_brand,complex,H0,Broj dokumenata po brendu (agregacija),couchdb,1000004,30,72.17,63.02,88.17
+2026-06-14T16:40:47,A_couchdb_only,T13,price_histogram,complex,H0,Histogram cijena (bucket interval 50),couchdb,1000004,30,90.54,78.55,121.64
+2026-06-14T16:40:47,B_couchdb_elasticsearch,T4,full_text_search,complex,H0,Kompleksna pretraga teksta + filter category=electronics,elasticsearch,1000004,30,60.1,34.83,322.03
+2026-06-14T16:40:47,B_couchdb_elasticsearch,T5,aggregation_by_category,complex,H0,Agregacija: prosjek i max cijene po kategoriji,elasticsearch,1000004,30,36.56,9.33,520.49
+2026-06-14T16:40:47,B_couchdb_elasticsearch,T10,multi_criteria_search,complex,H0,Brand + kategorija + tekst u nazivu (Samsung),elasticsearch,1000004,30,26.51,8.16,34.56
+2026-06-14T16:40:47,B_couchdb_elasticsearch,T11,top_rated_in_category,complex,H0,Top 20 po ratingu u kategoriji electronics,elasticsearch,1000004,30,30.47,16.68,67.88
+2026-06-14T16:40:47,B_couchdb_elasticsearch,T12,count_by_brand,complex,H0,Broj dokumenata po brendu (agregacija),elasticsearch,1000004,30,21.96,11.82,54.0
+2026-06-14T16:40:47,B_couchdb_elasticsearch,T13,price_histogram,complex,H0,Histogram cijena (bucket interval 50),elasticsearch,1000004,30,25.09,8.13,131.8

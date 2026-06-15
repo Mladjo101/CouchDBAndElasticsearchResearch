@@ -1,0 +1,7 @@
+timestamp,scenario,test_id,test_name,query_type,hypothesis,description,backend,doc_count,iterations,avg_ms,min_ms,max_ms
+2026-06-14T13:36:43,A_couchdb_only,T6,bulk_insert,write,H2,Bulk insert 100 dokumenata,couchdb,1004,30,33.67,21.9,69.86
+2026-06-14T13:36:43,A_couchdb_only,T14,single_insert,write,H2,Insert jednog dokumenta,couchdb,1004,30,23.78,17.89,45.68
+2026-06-14T13:36:43,A_couchdb_only,T15,update_with_sync,write,H2,Azuriranje dokumenta + sinhronizacija u ES,couchdb,1004,30,43.29,28.78,72.27
+2026-06-14T13:36:43,B_couchdb_elasticsearch,T6,bulk_insert,write,H2,Bulk insert 100 dokumenata,couchdb+elasticsearch,1004,30,477.26,365.55,906.82
+2026-06-14T13:36:43,B_couchdb_elasticsearch,T14,single_insert,write,H2,Insert jednog dokumenta,couchdb+elasticsearch,1004,30,46.63,27.18,115.73
+2026-06-14T13:36:43,B_couchdb_elasticsearch,T15,update_with_sync,write,H2,Azuriranje dokumenta + sinhronizacija u ES,couchdb+elasticsearch,1004,30,59.04,37.63,118.06
